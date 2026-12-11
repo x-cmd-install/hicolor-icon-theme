@@ -39,12 +39,31 @@ Total: **3,659** lines of code across **5** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **173** distros on [repology.org](https://repology.org/project/hicolor-icon-theme). **92** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.18` | ✅ latest |
+| Debian 14 | `0.18` | ✅ latest |
+| Debian 13 | `0.18` | ✅ latest |
+| Ubuntu 26.04 LTS | `0.18` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.17` | ⚠️ outdated |
+| Arch | `0.18` | ✅ latest |
+| Homebrew | `0.18` | ✅ latest |
+| Fedora rawhide | `0.18` | ✅ latest |
+| Nix unstable | `0.18` | ✅ latest |
+| Void | `0.18` | ✅ latest |
+| Alpine edge | `0.18` | ✅ latest |
+| openSUSE Tumbleweed | `0.18` | ✅ latest |
 
 ## Improve this data
 
@@ -55,4 +74,4 @@ Install metadata for hicolor-icon-theme lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:07:31Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:06:03Z._
