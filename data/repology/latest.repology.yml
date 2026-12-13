@@ -50,17 +50,6 @@
     - GPLv2+
   categories:
     - Unspecified
-- repo: artix
-  subrepo: world
-  srcname: hicolor-icon-theme
-  binname: hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.18"
-  origversion: 0.18-1
-  status: newest
-  summary: Freedesktop.org Hicolor icon theme
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_3_18
   subrepo: main
   srcname: hicolor-icon-theme
@@ -87,15 +76,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-only
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.17"
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: alpine_3_20
   subrepo: main
   srcname: hicolor-icon-theme
@@ -187,21 +167,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: raspbian_stable
-  subrepo: main
-  srcname: hicolor-icon-theme
-  binnames:
-    - hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.18"
-  origversion: 0.18-2
-  status: newest
-  maintainers:
-    - pkg-gnome-maintainers@lists.alioth.debian.org
-    - bigon@debian.org
-    - jbicha@ubuntu.com
-  categories:
-    - misc
 - repo: alt_p11
   srcname: icon-theme-hicolor
   binnames:
@@ -358,6 +323,17 @@
     - dinavanengeland@aur
   licenses:
     - GPL
+- repo: artix
+  subrepo: world
+  srcname: hicolor-icon-theme
+  binname: hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.18"
+  origversion: 0.18-1
+  status: newest
+  summary: Freedesktop.org Hicolor icon theme
+  licenses:
+    - GPL-2.0-or-later
 - repo: carbs
   subrepo: extra
   srcname: hicolor-icon-theme
@@ -458,6 +434,19 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: kaos
+  subrepo: main
+  srcname: hicolor-icon-theme
+  binname: hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.18"
+  origversion: 0.18-1
+  status: newest
+  summary: Freedesktop.org Hicolor icon theme
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - GPL2
 - repo: centos_stream_10
   subrepo: AppStream
   srcname: hicolor-icon-theme
@@ -515,21 +504,6 @@
   summary: default fallback used by the icon theme specification
   maintainers:
     - core-ports@crux.nu
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: hicolor-icon-theme
-  binnames:
-    - hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.18"
-  origversion: 0.18-2
-  status: newest
-  maintainers:
-    - pkg-gnome-maintainers@lists.alioth.debian.org
-    - bigon@debian.org
-    - jbicha@ubuntu.com
-  categories:
-    - misc
 - repo: crux_38
   subrepo: opt
   srcname: hicolor-icon-theme
@@ -608,6 +582,15 @@
     - joss@debian.org
   categories:
     - misc
+- repo: kiss_main
+  subrepo: extra
+  srcname: hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.18"
+  origversion: null
+  status: newest
+  maintainers:
+    - owen@owenrafferty.com
 - repo: debian_13
   subrepo: trixie/main
   srcname: hicolor-icon-theme
@@ -932,6 +915,19 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: openeuler_22_03_lts_sp3
+  srcname: hicolor-icon-theme
+  binnames:
+    - hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.17"
+  origversion: 0.17-7.oe2203sp3
+  status: outdated
+  summary: The default icon theme
+  licenses:
+    - GPLv2+
+  categories:
+    - Unspecified
 - repo: fedora_45
   subrepo: release
   srcname: mingw-hicolor-icon-theme
@@ -1056,28 +1052,6 @@
     - jbicha@ubuntu.com
   categories:
     - misc
-- repo: kaos
-  subrepo: main
-  srcname: hicolor-icon-theme
-  binname: hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.18"
-  origversion: 0.18-1
-  status: newest
-  summary: Freedesktop.org Hicolor icon theme
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - GPL2
-- repo: kiss_main
-  subrepo: extra
-  srcname: hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.18"
-  origversion: null
-  status: newest
-  maintainers:
-    - owen@owenrafferty.com
 - repo: liguros_stable
   srcname: x11-themes/hicolor-icon-theme
   visiblename: x11-themes/hicolor-icon-theme
@@ -1264,22 +1238,6 @@
     - nixpkgs@missing.ninja
   licenses:
     - GPL-2.0-only
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: hicolor-icon-theme
-  binnames:
-    - hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.17"
-  origversion: 0.17-2
-  status: outdated
-  maintainers:
-    - pkg-gnome-maintainers@lists.alioth.debian.org
-    - bigon@debian.org
-    - jbicha@debian.org
-    - joss@debian.org
-  categories:
-    - misc
 - repo: nix_stable_26_05
   srcname: hicolor-icon-theme
   visiblename: hicolor-icon-theme
@@ -1341,19 +1299,6 @@
   visiblename: hicolor-icon-theme
   version: "0.17"
   origversion: 0.17-6.oe2003sp4
-  status: outdated
-  summary: The default icon theme
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp3
-  srcname: hicolor-icon-theme
-  binnames:
-    - hicolor-icon-theme
-  visiblename: hicolor-icon-theme
-  version: "0.17"
-  origversion: 0.17-7.oe2203sp3
   status: outdated
   summary: The default icon theme
   licenses:
@@ -1777,6 +1722,52 @@
     - joss@debian.org
   categories:
     - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: hicolor-icon-theme
+  binnames:
+    - hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.18"
+  origversion: 0.18-2
+  status: newest
+  maintainers:
+    - pkg-gnome-maintainers@lists.alioth.debian.org
+    - bigon@debian.org
+    - jbicha@ubuntu.com
+  categories:
+    - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: hicolor-icon-theme
+  binnames:
+    - hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.17"
+  origversion: 0.17-2
+  status: outdated
+  maintainers:
+    - pkg-gnome-maintainers@lists.alioth.debian.org
+    - bigon@debian.org
+    - jbicha@debian.org
+    - joss@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: hicolor-icon-theme
+  binnames:
+    - hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.18"
+  origversion: 0.18-2
+  status: newest
+  maintainers:
+    - pkg-gnome-maintainers@lists.alioth.debian.org
+    - bigon@debian.org
+    - jbicha@ubuntu.com
+  categories:
+    - misc
 - repo: raspbian_testing
   subrepo: main
   srcname: hicolor-icon-theme
@@ -1911,6 +1902,15 @@
   version: "0.18"
   origversion: null
   status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: hicolor-icon-theme
+  visiblename: hicolor-icon-theme
+  version: "0.17"
+  origversion: null
+  status: outdated
   maintainers:
     - volkerdi@slackware.com
 - repo: slitaz_i486
